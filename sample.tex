@@ -1,0 +1,311 @@
+%==============================================================
+%  TWO-COLUMN RESUME TEMPLATE  (single file, no .cls needed)
+%  Compile with: pdfLaTeX  (Menu > Compiler > pdfLaTeX in Overleaf)
+%==============================================================
+\documentclass[10pt,a4paper]{article}
+
+%---------------- Page geometry -------------------------------
+\usepackage[a4paper,left=1.2cm,right=1.2cm,top=1.0cm,bottom=1.2cm]{geometry}
+
+%---------------- Packages ------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[default]{lato}      % <- the font. Comment out to use the default.
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{paracol}            % the two independent columns
+\usepackage{xcolor}
+\usepackage{fontawesome5}       % icons: \faGlobe \faEnvelope \faPhone ...
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+%---------------- Colours -------------------------------------
+\definecolor{HeadColor}{HTML}{1C3A5E}   % section titles + name
+\definecolor{AccentColor}{HTML}{2557A7}  % sub-headings, links
+\definecolor{BodyColor}{HTML}{333333}
+\definecolor{MetaColor}{HTML}{666666}   % dates / locations
+\color{BodyColor}
+
+%---------------- Global look ---------------------------------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\RaggedRight
+\setlist[itemize]{leftmargin=1.1em,topsep=2pt,parsep=0pt,itemsep=3pt,
+                  label=\textcolor{BodyColor}{\textbullet}}
+
+%==============================================================
+%  BUILDING BLOCKS  -- these are the commands you actually use
+%==============================================================
+
+% Section heading, left-aligned (main column)
+\newcommand{\cvsection}[1]{%
+  \par\vspace{10pt}%
+  {\Large\bfseries\color{HeadColor}\MakeUppercase{#1}}\par\vspace{1pt}%
+  {\color{HeadColor}\rule{\linewidth}{1.1pt}}\par\vspace{6pt}%
+}
+
+% Section heading, centred (sidebar)
+\newcommand{\cvsectionc}[1]{%
+  \par\vspace{10pt}%
+  {\centering\Large\bfseries\color{HeadColor}\MakeUppercase{#1}\par}\vspace{1pt}%
+  {\color{HeadColor}\rule{\linewidth}{1.1pt}}\par\vspace{6pt}%
+}
+
+% \cvevent{Role}{Organisation}{Dates}{Place}
+\newcommand{\cvevent}[4]{%
+  \par\vspace{2pt}{\large #1}\par\vspace{1pt}%
+  {\bfseries\color{AccentColor}#2}\par\vspace{3pt}%
+  {\small\color{MetaColor}\faCalendar*\hspace{4pt}#3\hfill
+   \faMapMarker*\hspace{4pt}#4}\par\vspace{4pt}%
+}
+
+% Centred entry for the sidebar: \cvedu{Degree}{Institute}{Dates}
+\newcommand{\cvedu}[3]{%
+  \par{\centering\large #1\par}\vspace{1pt}%
+  {\centering\bfseries\color{AccentColor}#2\par}\vspace{3pt}%
+  {\centering\small\color{MetaColor}\faCalendar*\hspace{4pt}#3\par}%
+}
+
+% Horizontal separators
+\newcommand{\divider}{\par\vspace{5pt}{\color{gray!45}\hrule height 0.4pt}\vspace{7pt}}
+\newcommand{\dashdivider}{\par\vspace{6pt}%
+  \tikz{\draw[dashed,gray!55,line width=.4pt](0,0)--(\linewidth,0);}\par\vspace{8pt}}
+
+% Rounded keyword pill: \cvtag{ROS2}
+\newcommand{\cvtag}[1]{%
+  \tikz[baseline]{\node[anchor=base,draw=gray!45,rounded corners=2pt,
+    inner xsep=6pt,inner ysep=4pt,text height=1.6ex,text depth=.5ex]{\small #1};}%
+  \hspace{1pt}\allowbreak
+}
+
+% Skill bar: \cvskill{Python}{4}   (level 0-5)
+\newcommand{\cvskill}[2]{%
+  \pgfmathsetmacro{\barfill}{#2/5*2}%
+  {\small\bfseries #1}\hfill
+  \begin{tikzpicture}[baseline=-0.5ex]
+    \fill[gray!25] (0,0) rectangle (2,0.13);
+    \fill[AccentColor] (0,0) rectangle (\barfill,0.13);
+  \end{tikzpicture}\par\vspace{3pt}%
+}
+
+% Dot rating: \cvdots{English}{5}
+\newcommand{\cvdots}[2]{%
+  {\small\bfseries #1}\hfill
+  \foreach \i in {1,...,5}{%
+    \ifnum\i>#2\relax\textcolor{gray!40}{$\bullet$}\else\textcolor{AccentColor}{$\bullet$}\fi}%
+  \par\vspace{2pt}%
+}
+
+% Circular photo: \cvphoto{2.5cm}{profile.jpg}
+\newcommand{\cvphoto}[2]{%
+  \pgfmathsetlengthmacro{\phrad}{0.5*#1}%
+  \begin{tikzpicture}
+    \clip (0,0) circle (\phrad);
+    \node at (0,0) {\includegraphics[width=#1]{#2}};
+  \end{tikzpicture}%
+}
+% Placeholder used until you upload a real photo -- delete when done
+\newcommand{\cvphotoplaceholder}[1]{%
+  \pgfmathsetlengthmacro{\phrad}{0.5*#1}%
+  \begin{tikzpicture}
+    \fill[gray!20] (0,0) circle (\phrad);
+    \node[gray!60,font=\scriptsize] at (0,0) {photo};
+  \end{tikzpicture}%
+}
+
+% Contact item: \contact{\faEnvelope}{text}
+\newcommand{\contact}[2]{\textcolor{HeadColor}{#1}\hspace{3pt}\small #2\hspace{14pt}}
+
+%==============================================================
+\begin{document}
+
+%--------------------------------------------------------------
+%  HEADER
+%--------------------------------------------------------------
+\begin{minipage}[c]{0.80\textwidth}
+  {\fontsize{30}{34}\selectfont\bfseries\color{HeadColor} Jaison Jose}\par\vspace{4pt}
+  {\large\bfseries\color{AccentColor} Control and Computation Engineer | Robotics Developer}\par\vspace{7pt}
+  \contact{\faGlobe}{\href{www.jaison-jose.in}{www.jaison-jose.in}}
+  \contact{\faEnvelope}{\href{mailto:jaisonjose241@gmail.com}{jaisonjose241@gmail.com}}
+  \contact{\faPhone}{+91 9654658198}
+  \contact{\faMapMarker*}{Delhi, IN}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.18\textwidth}
+  \raggedleft
+  \cvphoto{2.5cm}{profile.jpeg}
+\end{minipage}
+
+\vspace{6pt}
+
+%--------------------------------------------------------------
+%  TWO COLUMNS   (left 64% / right 36%)
+%--------------------------------------------------------------
+\columnratio{0.64}
+\setlength{\columnsep}{1.6em}
+\begin{paracol}{2}
+
+%============ LEFT COLUMN =====================================
+\cvsection{Experience}
+
+\cvevent{Sr. Project Technical Assistant}
+        {e-Yantra, ERTS Lab, IIT Bombay (Funded by MoE, Govt. of India)}
+        {5th July 2022 -- Ongoing}{Mumbai, IN}
+\begin{itemize}
+  \item Conceptualized and developed 4 robotic system challenges spanning 
+        embedded systems, ROS, and control theory; mentored 1000s of 
+        engineering students nationwide in design and implementation.
+  \item Trained 100+ faculty and 50+ colleges in embedded programming, 
+        ROS2, and control systems using differential drive robots, quadcopters, 
+        and balancing bots.
+\end{itemize}
+\divider
+
+\cvevent{Project Research Engineer (Intern)}
+        {SPCRC Lab, IIIT Hyderabad}
+        {August 2021 -- March 2022}{Hyderabad, IN}
+\begin{itemize}
+ \item  Designed CAD retrofit models with edge image processing and adaptive 
+        data sampling for water meter imaging with solar-powered optimization and consumption analytics.
+ \item  Deployed multi-protocol sensor networks (WiFi/Wisun/LoRa) across campus.
+\end{itemize}
+
+\cvsection{Key Projects}
+
+\cvevent{Project Title Goes Here}{Subtitle / Affiliation}
+        {June 2023 -- June 2024}{Mumbai, IN}
+\begin{itemize}
+  \item Use \textbf{bold} for the headline achievement in each bullet so the
+        eye catches it while skimming.
+  \item Keep each bullet to two lines. Numbers beat adjectives.
+\end{itemize}
+
+\divider
+
+\cvevent{Another Project}{Founder and Team Leader}
+        {June 2017 -- May 2019}{Surathkal, IN}
+\begin{itemize}
+  \item Short description of what you built and what it achieved.
+\end{itemize}
+
+\cvsection{Additional Projects}
+
+\textbf{Project Name}\hfill{\small\color{MetaColor}\faCalendar*\ June 2024}
+\begin{itemize}
+  \item One-line summary with a \href{https://github.com/}{Github Link}.
+\end{itemize}
+\vspace{4pt}
+\textbf{Another Project}\hfill{\small\color{MetaColor}\faCalendar*\ December 2024}
+\begin{itemize}
+  \item One-line summary.
+\end{itemize}
+
+\divider
+\textbf{e-Yantra Summer Intern}
+May 2021-July 2021
+\begin{itemize}
+  \item Image Segmentation of fruits using different segmentation models, its comparison.
+  \item Extracting the 3D coordinate of fruit to be picked after ML processing, and transformation in ROS.
+  \item Robotic arm operation to pick and detect fruit.
+\end{itemize}
+
+\cvsectionc{Position of Resposibility}
+
+\begin{itemize}
+  \item Managed e-Yantra Robotics Competition 2026 (25,000+ participants, 
+        70+ countries) integrating simulation and hardware challenges.
+  \item Leading the Engineering Exploratory Program (EEP) managed team responsible 
+        for curriculum design, deployment and autograder infrastructure. 
+        A course devolped for colleges having 480+ students per semester registration.
+  \item Theme lead of Niti Vahan, a vertical of scaled-down self-driving car stack for 
+        students participating in robotics competition.
+  \item Teaching Assistant of CS 7001: Robot Perception and Learning
+        Taught students concepts and ROS 2, assisting professor in lab activities and 
+        class demos.
+\end{itemize}
+
+%============ RIGHT COLUMN (SIDEBAR) ==========================
+\switchcolumn
+
+\cvsectionc{About}
+{\small\justifying
+Passionate about robotics and control theory, I'm learning to bridge the gap between academic 
+frameworks and real-world systems. I thrive on designing elegant solutions for resource-constrained 
+hardware and sharing knowledge through research, teaching, and collaboration with 
+for Indian needs. As a driven team player, I'm eager to tackle complex problems 
+that demand both rigor and creativity.\par}
+
+\cvsectionc{Education}
+
+\cvedu{M.Tech. in Control and Computing, Electrical Engg.}
+      {Indian Institute of Technology (IIT) Bombay}{Ongoing (8 GPA)}
+\dashdivider
+\cvedu{B.E. in Electronics and Telecommunication Engg.}
+      {St. Vincent Pallotti College of Engineering and Technology, Nagpur}{August 2018 -- June 2022 (9.5 GPA)}
+\dashdivider
+\cvedu{CBSE Senior Secondary (XI--XII)}
+      {Sahoday Sr. Sec. School, Delhi}{April 2016 -- March 2018 (82.2\%)}
+
+\cvsectionc{Publications}
+{\small
+\begin{itemize}[leftmargin=1em,itemsep=5pt]
+  \item Soofiyan Atar, Simranjeet Singh, \textbf{Jaison Jose}, Kavi Arya,
+        ``\textbf{Scalable and Low-Cost Remote Lab Platforms: Teaching Industrial
+        Robotics Using Open-Source Tools and Understanding Its Social Implications}'',
+        \textit{16th International Conference on Social Robotics (ICSR+AI 2024)}, 2024.
+        \href{https://doi.org/10.48550/arXiv.2412.15369}{DOI: 10.48550/arXiv.2412.15369}
+  \item Soofiyan Atar, Simranjeet Singh, \textbf{Jaison Jose}, Kavi Arya,
+        ``\textbf{P2Ag: Perception Pipeline in Agriculture for Robotic Harvesting of Tomatoes}'',
+        \textit{14th International Conference on Agents and Artificial Intelligence (ICAART 2022)}, 2022.\\
+        \href{https://doi.org/10.5220/0010786100003116}{DOI: 10.5220/0010786100003116}\\
+
+\end{itemize}}
+
+\newpage
+
+\cvsectionc{Languages}
+\cvskill{C++}{4}
+\cvskill{Python}{5}
+\vspace{4pt}
+\cvdots{English}{5}
+\cvdots{Hindi}{4}
+\cvdots{Malayalam}{4}
+
+\cvsectionc{Hands-on Exploration}
+{\centering
+\cvtag{ROS}\cvtag{Gazebo}\cvtag{Model Predictive Control}
+\cvtag{OpenCV}\cvtag{Embedded C} \cvtag{Reinforcement Learning}
+\cvtag{Path Planning}\cvtag{CAD}\cvtag{MATLAB}
+\par}
+
+\cvsectionc{Strengths}
+{\centering
+\cvtag{Problem Solving}\cvtag{Prototyping}
+\cvtag{Team Work}\cvtag{Leadership}\cvtag{Public Speaking}
+\par}
+
+\cvsectionc{Hobbies}
+{\centering
+\cvtag{Travelling}\cvtag{Music}
+\cvtag{Photography}\cvtag{Desiging posters}
+\par}
+
+\cvsectionc{Achievements}
+{\small
+\begin{itemize}[leftmargin=1em,itemsep=6pt]
+  \item \textbf{Student of the Year 2022} \\
+        Annual award given for best student in the batch based on academic and 
+        holistic activities from St. Vincent Pallotti College of Engineering and Technology
+  \item \textbf{AIR-4: Sahayak Bot Theme (2020-21)} \\
+        Implementing navigation of skid-steer bot with picking and placing of objects 
+        using ur5 arm in gazebo, using ROS. A robotics competition organized by e-Yantra, IIT Bombay.
+  \item \textbf{Innovation Callenge Regional Finalists (2020-21)} \\
+        Software-commanded autonomous drone that navigates predefined waypoints with 
+        real-time video feed, detects and localizes persons in the field, and transmits 
+        location data via nRF to a ground-station mobile interface for search-and-rescue coordination.
+        An innovation challenge competition organized by e-Yantra, IIT Bombay.
+\end{itemize}}
+
+\end{paracol}
+\end{document}
