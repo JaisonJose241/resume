@@ -1312,43 +1312,39 @@ Requested font "[lmsans10-bold]:mapping=tex-text;" at 14.4pt
 Requested font "[lmsans10-bold]:mapping=tex-text;" at 10.0pt
  -> lmsans10-bold
 
-Overfull \hbox (3.68605pt too wide) in paragraph at lines 234--238
+Overfull \hbox (6.09871pt too wide) in paragraph at lines 182--183
+[]\TU/lmss/m/n/10 Minimizing errors of vehicle dynamics using Koopman operation
+s on recorded 
+ []
+
+
+Overfull \hbox (3.68605pt too wide) in paragraph at lines 277--281
 \TU/lmss/m/n/9 demic frameworks and real-world systems. I thrive
  []
 
 
-Overfull \hbox (20.79408pt too wide) in paragraph at lines 234--238
-\TU/lmss/m/n/9 on designing elegant solutions for resource-constrained
+Overfull \hbox (1.49808pt too wide) in paragraph at lines 277--281
+\TU/lmss/m/n/9 strained hardware and sharing knowledge through
  []
 
 
-Overfull \hbox (4.87308pt too wide) in paragraph at lines 234--238
-\TU/lmss/m/n/9 hardware and sharing knowledge through research,
- []
-
-
-Overfull \hbox (0.7919pt too wide) in paragraph at lines 234--238
-\TU/lmss/m/n/9 teaching, and collaboration with for Indian needs.
- []
-
-
-Overfull \hbox (0.4pt too wide) in paragraph at lines 244--244
+Overfull \hbox (0.4pt too wide) in paragraph at lines 287--287
 [][]  
  []
 
 
-Overfull \hbox (0.4pt too wide) in paragraph at lines 247--247
+Overfull \hbox (0.4pt too wide) in paragraph at lines 290--290
 [][]  
  []
 
 Requested font "[lmsans10-bold]:mapping=tex-text;" at 9.0pt
  -> lmsans10-bold
 LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <9> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 257.
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 308.
 Requested font "[lmsans9-oblique]:mapping=tex-text;" at 9.0pt
  -> lmsans9-oblique
 
-Overfull \hbox (6.268pt too wide) in paragraph at lines 259--261
+Overfull \hbox (6.268pt too wide) in paragraph at lines 306--308
 \TU/lmss/bx/n/9 Jose\TU/lmss/m/n/9 , Kavi Arya, “\TU/lmss/bx/n/9 P2Ag: Percepti
 on Pipeline 
  []
@@ -1359,4 +1355,4 @@ on Pipeline
 Package rerunfilecheck Info: File `sample.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  )
-Output written on sample.xdv (2 pages, 81528 bytes).
+Output written on sample.xdv (2 pages, 107212 bytes).
