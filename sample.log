@@ -1,35 +1,44 @@
-**
-(sample.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2026.12.4)  4 DEC 2026 15:51
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**sample.tex
+(./sample.tex
 LaTeX2e <2021-11-15> patch level 1
-L3 programming layer <2022-02-24> (article.cls
+L3 programming layer <2022-01-21>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
-(size10.clo
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo
 File: size10.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
 )
-\c@part=\count181
-\c@section=\count182
-\c@subsection=\count183
-\c@subsubsection=\count184
-\c@paragraph=\count185
-\c@subparagraph=\count186
-\c@figure=\count187
-\c@table=\count188
+\c@part=\count185
+\c@section=\count186
+\c@subsection=\count187
+\c@subsubsection=\count188
+\c@paragraph=\count189
+\c@subparagraph=\count190
+\c@figure=\count191
+\c@table=\count192
 \abovecaptionskip=\skip47
 \belowcaptionskip=\skip48
 \bibindent=\dimen138
-) (geometry.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
- (keyval.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
 \KV@toks@=\toks16
-) (ifvtex.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
- (iftex.sty
-Package: iftex 2022/02/03 v1.0f TeX engine tests
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2020/03/06 v1.0d TeX engine tests
 ))
-\Gm@cnth=\count189
-\Gm@cntv=\count190
-\c@Gm@tempcnt=\count191
+\Gm@cnth=\count193
+\Gm@cntv=\count194
+\c@Gm@tempcnt=\count195
 \Gm@bindingoffset=\dimen139
 \Gm@wd@mp=\dimen140
 \Gm@odd@mp=\dimen141
@@ -39,23 +48,19 @@ Package: iftex 2022/02/03 v1.0f TeX engine tests
 \Gm@layouthoffset=\dimen145
 \Gm@layoutvoffset=\dimen146
 \Gm@dimlist=\toks17
-) (fontenc.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 11
-2.
-(t1lmr.fd
-File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)) (inputenc.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2021/02/14 v1.3d Input encoding file
 \inpenc@prehook=\toks18
 \inpenc@posthook=\toks19
-
-
-Package inputenc Warning: inputenc package ignored with utf8 based engines.
-
-) (lato.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/lato/lato.sty
 Package: lato 2019/06/20 Style file for Lato.
- (fontaxes.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontaxes/fontaxes.sty
 Package: fontaxes 2020/07/21 v1.0e Font selection axes
 LaTeX Info: Redefining \upshape on input line 29.
 LaTeX Info: Redefining \itshape on input line 31.
@@ -67,682 +72,65 @@ LaTeX Info: Redefining \ulcshape on input line 41.
 LaTeX Info: Redefining \textsw on input line 47.
 LaTeX Info: Redefining \textssc on input line 48.
 LaTeX Info: Redefining \textulc on input line 49.
-) (ifluatex.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
-) (ifxetex.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty
 Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
-) (xkeyval.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
 Package: xkeyval 2020/11/20 v2.8 package option processing (HA)
- (xkeyval
-(xkvutils
+
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex
 \XKV@toks=\toks20
 \XKV@tempa@toks=\toks21
 )
-\XKV@depth=\count192
+\XKV@depth=\count196
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
-)) (fontspec.sty (xparse.sty (expl3.sty
-Package: expl3 2022-02-24 L3 programming layer (loader) 
- (l3backend-xetex.def
-File: l3backend-xetex.def 2022-02-07 L3 backend support: XeTeX
-\c__kernel_sys_dvipdfmx_version_int=\count193
-\l__color_backend_stack_int=\count194
-\g__color_backend_stack_int=\count195
-\g__graphics_track_int=\count196
-\l__pdf_internal_box=\box50
-\g__pdf_backend_object_int=\count197
-\g__pdf_backend_annotation_int=\count198
-\g__pdf_backend_link_int=\count199
-))
-Package: xparse 2022-01-12 L3 Experimental document command parser
-)
-Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
-
-(fontspec-xetex.sty
-Package: fontspec-xetex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTe
-X
-\l__fontspec_script_int=\count266
-\l__fontspec_language_int=\count267
-\l__fontspec_strnum_int=\count268
-\l__fontspec_tmp_int=\count269
-\l__fontspec_tmpa_int=\count270
-\l__fontspec_tmpb_int=\count271
-\l__fontspec_tmpc_int=\count272
-\l__fontspec_em_int=\count273
-\l__fontspec_emdef_int=\count274
-\l__fontspec_strong_int=\count275
-\l__fontspec_strongdef_int=\count276
-\l__fontspec_tmpa_dim=\dimen147
-\l__fontspec_tmpb_dim=\dimen148
-\l__fontspec_tmpc_dim=\dimen149
- (fontenc.sty
-Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
-) (fontspec.cfg)))
-Requested font "[Lato-Regular.ttf]/OT" at 9.99997pt
- -> Lato-Regular.ttf
-Requested font "[Lato-Regular.ttf]/OT" at 10.00003pt
- -> Lato-Regular.ttf
-Requested font "[Lato-Hairline.ttf]/OT:script=latn;language=dflt;" at 10.00003p
-t
- -> Lato-Hairline.ttf
-Requested font "[Lato-HairlineItalic.ttf]/OT:script=latn;language=dflt;" at 10.
-00003pt
- -> Lato-HairlineItalic.ttf
-Requested font "[Lato-Thin.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Thin.ttf
-Requested font "[Lato-ThinItalic.ttf]/OT:script=latn;language=dflt;" at 10.0000
-3pt
- -> Lato-ThinItalic.ttf
-Requested font "[Lato-Light.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Light.ttf
-Requested font "[Lato-LightItalic.ttf]/OT:script=latn;language=dflt;" at 10.000
-03pt
- -> Lato-LightItalic.ttf
-Requested font "[Lato-Medium.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Medium.ttf
-Requested font "[Lato-MediumItalic.ttf]/OT:script=latn;language=dflt;" at 10.00
-003pt
- -> Lato-MediumItalic.ttf
-Requested font "[Lato-Semibold.ttf]/OT:script=latn;language=dflt;" at 10.00003p
-t
- -> Lato-Semibold.ttf
-Requested font "[Lato-SemiboldItalic.ttf]/OT:script=latn;language=dflt;" at 10.
-00003pt
- -> Lato-SemiboldItalic.ttf
-Requested font "[Lato-Bold.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Bold.ttf
-Requested font "[Lato-BoldItalic.ttf]/OT:script=latn;language=dflt;" at 10.0000
-3pt
- -> Lato-BoldItalic.ttf
-Requested font "[Lato-Heavy.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Heavy.ttf
-Requested font "[Lato-HeavyItalic.ttf]/OT:script=latn;language=dflt;" at 10.000
-03pt
- -> Lato-HeavyItalic.ttf
-Requested font "[Lato-Black.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Black.ttf
-Requested font "[Lato-BlackItalic.ttf]/OT:script=latn;language=dflt;" at 10.000
-03pt
- -> Lato-BlackItalic.ttf
-Requested font "[Lato-Regular.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Regular.ttf
-Requested font "[Lato-Italic.ttf]/OT:script=latn;language=dflt;" at 10.00003pt
- -> Lato-Italic.ttf
-
-Package fontspec Info: Font family 'lato-TLF' created for font 'Lato' with
-(fontspec)             options
-(fontspec)             [Extension=.ttf,Ligatures={TeX,Common},Scale=1,FontFace=
-{ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace={el}{n}{*-Thin
-},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFace={l}{it}{*-L
-ightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFace={mb}{n}{*-Me
-dium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibold},FontFace={
-sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it}{*-BoldItalic
-},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n}{*-Heavy},Fon
-tFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace={ub}{it}{*-Bla
-ckItalic},Numbers={Monospaced,Lining},NFSSFamily=lato-TLF].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-
-Package fontspec Info: Font family 'lato-LF' created for font 'Lato' with
-(fontspec)             options
-(fontspec)             [Extension=.ttf,Ligatures={TeX,Common},Scale=1,FontFace=
-{ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace={el}{n}{*-Thin
-},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFace={l}{it}{*-L
-ightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFace={mb}{n}{*-Me
-dium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibold},FontFace={
-sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it}{*-BoldItalic
-},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n}{*-Heavy},Fon
-tFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace={ub}{it}{*-Bla
-ckItalic},Numbers={Proportional,Lining},NFSSFamily=lato-LF].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+pnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-
-Package fontspec Info: Font family 'lato-TOsF' created for font 'Lato' with
-(fontspec)             options
-(fontspec)             [Extension=.ttf,Ligatures={TeX,Common},Scale=1,FontFace=
-{ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace={el}{n}{*-Thin
-},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFace={l}{it}{*-L
-ightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFace={mb}{n}{*-Me
-dium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibold},FontFace={
-sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it}{*-BoldItalic
-},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n}{*-Heavy},Fon
-tFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace={ub}{it}{*-Bla
-ckItalic},Numbers={Monospaced,OldStyle},NFSSFamily=lato-TOsF].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+onum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-
-Package fontspec Info: Font family 'lato-OsF' created for font 'Lato' with
-(fontspec)             options
-(fontspec)             [Extension=.ttf,Ligatures={TeX,Common},Scale=1,FontFace=
-{ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace={el}{n}{*-Thin
-},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFace={l}{it}{*-L
-ightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFace={mb}{n}{*-Me
-dium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibold},FontFace={
-sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it}{*-BoldItalic
-},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n}{*-Heavy},Fon
-tFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace={ub}{it}{*-Bla
-ckItalic},Numbers={Proportional,OldStyle},NFSSFamily=lato-OsF].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+pnum;+onum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-
-Package fontspec Info: Font family 'fla' created for font 'Lato' with options
-(fontspec)             [Extension=.ttf,Ligatures={TeX,Common},Scale=1,FontFace=
-{ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace={el}{n}{*-Thin
-},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFace={l}{it}{*-L
-ightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFace={mb}{n}{*-Me
-dium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibold},FontFace={
-sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it}{*-BoldItalic
-},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n}{*-Heavy},Fon
-tFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace={ub}{it}{*-Bla
-ckItalic},Numbers={Monospaced,Lining},NFSSFamily=fla].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-
-Package fontspec Info: Font family 'Lato(0)' created for font 'Lato' with
-(fontspec)             options
-(fontspec)             [Ligatures=TeX,Extension=.ttf,Ligatures={TeX,Common},Sca
-le=1,FontFace={ul}{n}{*-Hairline},FontFace={ul}{it}{*-HairlineItalic},FontFace=
-{el}{n}{*-Thin},FontFace={el}{it}{*-ThinItalic},FontFace={l}{n}{*-Light},FontFa
-ce={l}{it}{*-LightItalic},UprightFont={*-Regular},ItalicFont={*-Italic},FontFac
-e={mb}{n}{*-Medium},FontFace={mb}{it}{*-MediumItalic},FontFace={sb}{n}{*-Semibo
-ld},FontFace={sb}{it}{*-SemiboldItalic},FontFace={b}{n}{*-Bold},FontFace={b}{it
-}{*-BoldItalic},BoldFont={*-Bold},BoldItalicFont={*-BoldItalic},FontFace={eb}{n
-}{*-Heavy},FontFace={eb}{it}{*-HeavyItalic},FontFace={ub}{n}{*-Black},FontFace=
-{ub}{it}{*-BlackItalic},Numbers={Monospaced,Lining}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - (ul/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Hairline.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/sc) with NFSS spec.: 
-(fontspec)             - (ul/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HairlineItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ul/scit) with NFSS spec.: 
-(fontspec)             - (el/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Thin.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/sc) with NFSS spec.: 
-(fontspec)             - (el/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-ThinItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (el/scit) with NFSS spec.: 
-(fontspec)             - (l/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Light.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/sc) with NFSS spec.: 
-(fontspec)             - (l/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-LightItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (l/scit) with NFSS spec.: 
-(fontspec)             - (mb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Medium.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/sc) with NFSS spec.: 
-(fontspec)             - (mb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-MediumItalic.ttf]/OT:script=latn;language
-=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (mb/scit) with NFSS spec.: 
-(fontspec)             - (sb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Semibold.ttf]/OT:script=latn;language=dfl
-t;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/sc) with NFSS spec.: 
-(fontspec)             - (sb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-SemiboldItalic.ttf]/OT:script=latn;langua
-ge=dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (sb/scit) with NFSS spec.: 
-(fontspec)             - 'bold' (b/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Bold.ttf]/OT:script=latn;language=dflt;+l
-iga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
-(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BoldItalic.ttf]/OT:script=latn;language=d
-flt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
-(fontspec)             - (eb/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Heavy.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/sc) with NFSS spec.: 
-(fontspec)             - (eb/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-HeavyItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (eb/scit) with NFSS spec.: 
-(fontspec)             - (ub/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Black.ttf]/OT:script=latn;language=dflt;+
-liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/sc) with NFSS spec.: 
-(fontspec)             - (ub/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-BlackItalic.ttf]/OT:script=latn;language=
-dflt;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             -  (ub/scit) with NFSS spec.: 
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Regular.ttf]/OT:script=latn;language=dflt
-;+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
-(fontspec)             - 'italic' (m/it) with NFSS spec.:
-(fontspec)             <->s*[1]"[Lato-Italic.ttf]/OT:script=latn;language=dflt;
-+liga;+tnum;+lnum;mapping=tex-text;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
-
-LaTeX Font Info:    Font shape `TU/Lato(0)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 156.
-Requested font "[Lato-Regular.ttf]/OT:script=latn;language=dflt;+liga;+tnum;+ln
-um;mapping=tex-text;" at 10.0pt
- -> Lato-Regular.ttf
-) (paracol.sty
+)))
+(/usr/share/texlive/texmf-dist/tex/latex/paracol/paracol.sty
 Package: paracol 2018/12/31 v1.35 
-\pcol@currcol=\count277
-\pcol@nextcol=\count278
-\pcol@ncol=\count279
-\pcol@ncolleft=\count280
-\pcol@page=\count281
-\pcol@basepage=\count282
-\pcol@toppage=\count283
-\pcol@footnotebase=\count284
-\pcol@nfootnotes=\count285
-\pcol@mcid=\count286
-\pcol@prevdepth=\dimen150
-\pcol@colht=\dimen151
-\pcol@textfloatsep=\dimen152
-\pcol@lrmargin=\dimen153
-\pagerim=\dimen154
+\pcol@currcol=\count197
+\pcol@nextcol=\count198
+\pcol@ncol=\count199
+\pcol@ncolleft=\count266
+\pcol@page=\count267
+\pcol@basepage=\count268
+\pcol@toppage=\count269
+\pcol@footnotebase=\count270
+\pcol@nfootnotes=\count271
+\pcol@mcid=\count272
+\pcol@prevdepth=\dimen147
+\pcol@colht=\dimen148
+\pcol@textfloatsep=\dimen149
+\pcol@lrmargin=\dimen150
+\pagerim=\dimen151
 \pcol@topskip=\skip49
 \belowfootnoteskip=\skip50
-\pcol@topfnotes=\box51
-\pcol@prespan=\box52
-\pcol@rightpage=\box53
-\pcol@colorstack@saved=\box54
-\pcol@tempboxa=\box55
-\pcol@tempboxb=\box56
+\pcol@topfnotes=\box50
+\pcol@prespan=\box51
+\pcol@rightpage=\box52
+\pcol@colorstack@saved=\box53
+\pcol@tempboxa=\box54
+\pcol@tempboxb=\box55
 \pcol@colorins=\insert252
 \pcol@everyvbox=\toks22
-) (xcolor.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
 
-(color.cfg
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
-Package xcolor Info: Driver file: xetex.def on input line 227.
- (xetex.def
-File: xetex.def 2021/03/18 v5.0k Graphics/color driver for xetex
+Package xcolor Info: Driver file: pdftex.def on input line 227.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
 )
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1356.
 Package xcolor Info: Model `RGB' extended on input line 1368.
 Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
 Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
@@ -750,33 +138,40 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
-) (fontawesome5.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/fontawesome5.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2022-01-21 L3 programming layer (loader) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2022-01-12 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count273
+\l__pdf_internal_box=\box56
+))
 Package: fontawesome5 2021/06/04 v5.15.3 Font Awesome 5
- (l3keys2e.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
 Package: l3keys2e 2022-01-12 LaTeX2e option processing using LaTeX3 keys
 )
-(fontawesome5-utex-helper.sty
-Package: fontawesome5-utex-helper 2021/06/04 v5.15.3 uTeX helper for fontawesom
-e5
-LaTeX Font Info:    Trying to load font information for TU+fontawesomefree on i
-nput line 69.
- (tufontawesomefree.fd)
-Requested font "[FontAwesome5Free-Solid-900.otf]:script=latn;" at 10.0pt
- -> FontAwesome5Free-Solid-900.otf
-LaTeX Font Info:    Trying to load font information for TU+fontawesomebrands on
- input line 70.
- (tufontawesomebrands.fd)
-Requested font "[FontAwesome5Brands-Regular-400.otf]:script=latn;" at 10.0pt
- -> FontAwesome5Brands-Regular-400.otf
-)) (enumitem.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2022-01-12 L3 Experimental document command parser
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/fontawesome5-generic-help
+er.sty
+Package: fontawesome5-generic-helper 2021/06/04 v5.15.3 non-uTeX helper for fon
+tawesome5
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def)
+)) (/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2019/06/20 v3.9 Customized lists
 \labelindent=\skip51
-\enit@outerparindent=\dimen155
+\enit@outerparindent=\dimen152
 \enit@toks=\toks23
 \enit@inbox=\box57
-\enit@count@id=\count287
-\enitdp@description=\count288
-) (ragged2e.sty
+\enit@count@id=\count274
+\enitdp@description=\count275
+)
+(/usr/share/texlive/texmf-dist/tex/latex/ragged2e/ragged2e.sty
 Package: ragged2e 2021/12/15 v3.1 ragged2e Package
 \CenteringLeftskip=\skip52
 \RaggedLeftLeftskip=\skip53
@@ -792,330 +187,418 @@ Package: ragged2e 2021/12/15 v3.1 ragged2e Package
 \RaggedLeftParindent=\skip63
 \RaggedRightParindent=\skip64
 \JustifyingParindent=\skip65
-) (tikz.sty (pgf.sty (pgfrcs.sty
-(pgfutil-common.tex
-\pgfutil@everybye=\toks24
-\pgfutil@tempdima=\dimen156
-\pgfutil@tempdimb=\dimen157
- (pgfutil-common-lists.tex)) (pgfutil-latex.def
-\pgfutil@abb=\box58
 )
-(pgfrcs.code.tex (pgf.revision.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks24
+\pgfutil@tempdima=\dimen153
+\pgfutil@tempdimb=\dimen154
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common-lists.t
+ex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box58
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
 ))
 Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
- (pgfcore.sty (graphicx.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
- (graphics.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
 Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
 
-(trig.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
 Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
-) (graphics.cfg
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: xetex.def on input line 107.
+Package graphics Info: Driver file: pdftex.def on input line 107.
 )
-\Gin@req@height=\dimen158
-\Gin@req@width=\dimen159
-) (pgfsys.sty (pgfsys.code.tex
+\Gin@req@height=\dimen155
+\Gin@req@width=\dimen156
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
- (pgfkeys.code.tex
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks25
 \pgfkeys@temptoks=\toks26
 
-(pgfkeysfiltered.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeysfiltered.code.t
+ex
 \pgfkeys@tmptoks=\toks27
 ))
-\pgf@x=\dimen160
-\pgf@y=\dimen161
-\pgf@xa=\dimen162
-\pgf@ya=\dimen163
-\pgf@xb=\dimen164
-\pgf@yb=\dimen165
-\pgf@xc=\dimen166
-\pgf@yc=\dimen167
-\pgf@xd=\dimen168
-\pgf@yd=\dimen169
+\pgf@x=\dimen157
+\pgf@y=\dimen158
+\pgf@xa=\dimen159
+\pgf@ya=\dimen160
+\pgf@xb=\dimen161
+\pgf@yb=\dimen162
+\pgf@xc=\dimen163
+\pgf@yc=\dimen164
+\pgf@xd=\dimen165
+\pgf@yd=\dimen166
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count289
-\c@pgf@countb=\count290
-\c@pgf@countc=\count291
-\c@pgf@countd=\count292
+\c@pgf@counta=\count276
+\c@pgf@countb=\count277
+\c@pgf@countc=\count278
+\c@pgf@countd=\count279
 \t@pgf@toka=\toks28
 \t@pgf@tokb=\toks29
 \t@pgf@tokc=\toks30
-\pgf@sys@id@count=\count293
- (pgf.cfg
+\pgf@sys@id@count=\count280
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
 )
-Driver file for pgf: pgfsys-xetex.def
- (pgfsys-xetex.def
-File: pgfsys-xetex.def 2021/05/15 v3.1.9a (3.1.9a)
- (pgfsys-dvipdfmx.def
-File: pgfsys-dvipdfmx.def 2021/05/15 v3.1.9a (3.1.9a)
+Driver file for pgf: pgfsys-pdftex.def
 
-(pgfsys-common-pdf.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2021/05/15 v3.1.9a (3.1.9a)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f
 File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
-)
-\pgfsys@objnum=\count294
-))) (pgfsyssoftpath.code.tex
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex
 File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfsyssoftpath@smallbuffer@items=\count295
-\pgfsyssoftpath@bigbuffer@items=\count296
-) (pgfsysprotocol.code.tex
+\pgfsyssoftpath@smallbuffer@items=\count281
+\pgfsyssoftpath@bigbuffer@items=\count282
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex
 File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)) (pgfcore.code.tex
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
 Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
- (pgfmath.code.tex (pgfmathcalc.code.tex
-(pgfmathutil.code.tex) (pgfmathparser.code.tex
-\pgfmath@dimen=\dimen170
-\pgfmath@count=\count297
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen167
+\pgfmath@count=\count283
 \pgfmath@box=\box59
 \pgfmath@toks=\toks31
 \pgfmath@stack@operand=\toks32
 \pgfmath@stack@operation=\toks33
-) (pgfmathfunctions.code.tex
-(pgfmathfunctions.basic.code.tex) (pgfmathfunctions.trigonometric.code.tex)
-(pgfmathfunctions.random.code.tex) (pgfmathfunctions.comparison.code.tex)
-(pgfmathfunctions.base.code.tex) (pgfmathfunctions.round.code.tex)
-(pgfmathfunctions.misc.code.tex) (pgfmathfunctions.integerarithmetics.code.tex)
-)) (pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count298
-)) (pgfint.code.tex) (pgfcorepoints.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonomet
+ric.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.cod
+e.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerari
+thmetics.code.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count284
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
+x
 File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@picminx=\dimen171
-\pgf@picmaxx=\dimen172
-\pgf@picminy=\dimen173
-\pgf@picmaxy=\dimen174
-\pgf@pathminx=\dimen175
-\pgf@pathmaxx=\dimen176
-\pgf@pathminy=\dimen177
-\pgf@pathmaxy=\dimen178
-\pgf@xx=\dimen179
-\pgf@xy=\dimen180
-\pgf@yx=\dimen181
-\pgf@yy=\dimen182
-\pgf@zx=\dimen183
-\pgf@zy=\dimen184
+\pgf@picminx=\dimen168
+\pgf@picmaxx=\dimen169
+\pgf@picminy=\dimen170
+\pgf@picmaxy=\dimen171
+\pgf@pathminx=\dimen172
+\pgf@pathmaxx=\dimen173
+\pgf@pathminy=\dimen174
+\pgf@pathmaxy=\dimen175
+\pgf@xx=\dimen176
+\pgf@xy=\dimen177
+\pgf@yx=\dimen178
+\pgf@yy=\dimen179
+\pgf@zx=\dimen180
+\pgf@zy=\dimen181
 )
-(pgfcorepathconstruct.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
+code.tex
 File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@path@lastx=\dimen185
-\pgf@path@lasty=\dimen186
-) (pgfcorepathusage.code.tex
-File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@shorten@end@additional=\dimen187
-\pgf@shorten@start@additional=\dimen188
+\pgf@path@lastx=\dimen182
+\pgf@path@lasty=\dimen183
 )
-(pgfcorescopes.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
+.tex
+File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@shorten@end@additional=\dimen184
+\pgf@shorten@start@additional=\dimen185
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
+x
 File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfpic=\box60
 \pgf@hbox=\box61
 \pgf@layerbox@main=\box62
-\pgf@picture@serial@count=\count299
-) (pgfcoregraphicstate.code.tex
-File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgflinewidth=\dimen189
+\pgf@picture@serial@count=\count285
 )
-(pgfcoretransformations.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
+ode.tex
+File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgflinewidth=\dimen186
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
+s.code.tex
 File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@pt@x=\dimen190
-\pgf@pt@y=\dimen191
-\pgf@pt@temp=\dimen192
-) (pgfcorequick.code.tex
+\pgf@pt@x=\dimen187
+\pgf@pt@y=\dimen188
+\pgf@pt@temp=\dimen189
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 )
-(pgfcoreobjects.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.t
+ex
 File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-) (pgfcorepathprocessing.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing
+.code.tex
 File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 )
-(pgfcorearrows.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
+x
 File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfarrowsep=\dimen193
-) (pgfcoreshade.code.tex
+\pgfarrowsep=\dimen190
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@max=\dimen194
-\pgf@sys@shading@range@num=\count300
-\pgf@shadingcount=\count301
-) (pgfcoreimage.code.tex
+\pgf@max=\dimen191
+\pgf@sys@shading@range@num=\count286
+\pgf@shadingcount=\count287
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 
-(pgfcoreexternal.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
+tex
 File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfexternal@startupbox=\box63
-)) (pgfcorelayers.code.tex
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
+x
 File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 )
-(pgfcoretransparency.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.c
+ode.tex
 File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-) (pgfcorepatterns.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.
+tex
 File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-) (pgfcorerdf.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-))) (pgfmoduleshapes.code.tex
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfnodeparttextbox=\box64
-) (pgfmoduleplot.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 )
-(pgfcomp-version-0-65.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
+.sty
 Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@nodesepstart=\dimen195
-\pgf@nodesepend=\dimen196
-) (pgfcomp-version-1-18.sty
+\pgf@nodesepstart=\dimen192
+\pgf@nodesepend=\dimen193
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
+.sty
 Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
-)) (pgffor.sty (pgfkeys.sty (pgfkeys.code.tex)) (pgfmath.sty (pgfmath.code.tex)
-) (pgffor.code.tex
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
 
-(pgfmath.code.tex)
-\pgffor@iter=\dimen197
-\pgffor@skip=\dimen198
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)
+\pgffor@iter=\dimen194
+\pgffor@skip=\dimen195
 \pgffor@stack=\toks34
 \pgffor@toks=\toks35
-)) (tikz.code.tex
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
 Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
- (pgflibraryplothandlers.code.tex
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
+.code.tex
 File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@plot@mark@count=\count302
-\pgfplotmarksize=\dimen199
+\pgf@plot@mark@count=\count288
+\pgfplotmarksize=\dimen196
 )
-\tikz@lastx=\dimen256
-\tikz@lasty=\dimen257
-\tikz@lastxsaved=\dimen258
-\tikz@lastysaved=\dimen259
-\tikz@lastmovetox=\dimen260
-\tikz@lastmovetoy=\dimen261
-\tikzleveldistance=\dimen262
-\tikzsiblingdistance=\dimen263
+\tikz@lastx=\dimen197
+\tikz@lasty=\dimen198
+\tikz@lastxsaved=\dimen199
+\tikz@lastysaved=\dimen256
+\tikz@lastmovetox=\dimen257
+\tikz@lastmovetoy=\dimen258
+\tikzleveldistance=\dimen259
+\tikzsiblingdistance=\dimen260
 \tikz@figbox=\box65
 \tikz@figbox@bg=\box66
 \tikz@tempbox=\box67
 \tikz@tempbox@bg=\box68
-\tikztreelevel=\count303
-\tikznumberofchildren=\count304
-\tikznumberofcurrentchild=\count305
-\tikz@fig@count=\count306
+\tikztreelevel=\count289
+\tikznumberofchildren=\count290
+\tikznumberofcurrentchild=\count291
+\tikz@fig@count=\count292
 
-(pgfmodulematrix.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfmatrixcurrentrow=\count307
-\pgfmatrixcurrentcolumn=\count308
-\pgf@matrix@numberofcolumns=\count309
+\pgfmatrixcurrentrow=\count293
+\pgfmatrixcurrentcolumn=\count294
+\pgf@matrix@numberofcolumns=\count295
 )
-\tikz@expandcount=\count310
- (tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-))) (hyperref.sty
-Package: hyperref 2022-02-21 v7.00n Hypertext links for LaTeX
+\tikz@expandcount=\count296
 
-(ltxcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
-) (pdftexcmds.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
- (infwarerr.sty
+
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
-Package pdftexcmds Info: \pdfdraftmode not found.
-) (kvsetkeys.sty
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
 )
-(kvdefinekeys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (pdfescape.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
-) (hycolor.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (letltxmacro.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
-) (auxhook.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
 Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
-) (kvoptions.sty
+)
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
 )
-\@linkdim=\dimen264
-\Hy@linkcounter=\count311
-\Hy@pagecounter=\count312
- (pd1enc.def
-File: pd1enc.def 2022-02-21 v7.00n Hyperref: PDFDocEncoding definition (HO)
-) (intcalc.sty
+\@linkdim=\dimen261
+\Hy@linkcounter=\count297
+\Hy@pagecounter=\count298
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel la
+nguages
+)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
-) (etexcmds.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
 Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 )
-\Hy@SavedSpaceFactor=\count313
- (puenc.def
-File: puenc.def 2022-02-21 v7.00n Hyperref: PDF Unicode definition (HO)
-)
-Package hyperref Info: Hyper figures OFF on input line 4137.
-Package hyperref Info: Link nesting OFF on input line 4142.
-Package hyperref Info: Hyper index ON on input line 4145.
-Package hyperref Info: Plain pages OFF on input line 4152.
-Package hyperref Info: Backreferencing OFF on input line 4157.
-Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4390.
-\c@Hy@tempcnt=\count314
+\Hy@SavedSpaceFactor=\count299
 
-(url.sty
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4192.
+Package hyperref Info: Link nesting OFF on input line 4197.
+Package hyperref Info: Hyper index ON on input line 4200.
+Package hyperref Info: Plain pages OFF on input line 4207.
+Package hyperref Info: Backreferencing OFF on input line 4212.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4445.
+\c@Hy@tempcnt=\count300
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip16
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4749.
-\XeTeXLinkMargin=\dimen265
-Requested font "pzdr" at 0.00002pt
- -> pzdr
- (bitset.sty
+LaTeX Info: Redefining \url on input line 4804.
+\XeTeXLinkMargin=\dimen262
+
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (bigintcalc.sty
+
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count315
-\Field@Width=\dimen266
-\Fld@charsize=\dimen267
-Package hyperref Info: Hyper figures OFF on input line 6027.
-Package hyperref Info: Link nesting OFF on input line 6032.
-Package hyperref Info: Hyper index ON on input line 6035.
-Package hyperref Info: backreferencing OFF on input line 6042.
-Package hyperref Info: Link coloring OFF on input line 6047.
-Package hyperref Info: Link coloring with OCG OFF on input line 6052.
-Package hyperref Info: PDF/A mode OFF on input line 6057.
-LaTeX Info: Redefining \ref on input line 6097.
-LaTeX Info: Redefining \pageref on input line 6101.
- (atbegshi-ltx.sty
+\Fld@menulength=\count301
+\Field@Width=\dimen263
+\Fld@charsize=\dimen264
+Package hyperref Info: Hyper figures OFF on input line 6076.
+Package hyperref Info: Link nesting OFF on input line 6081.
+Package hyperref Info: Hyper index ON on input line 6084.
+Package hyperref Info: backreferencing OFF on input line 6091.
+Package hyperref Info: Link coloring OFF on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6101.
+Package hyperref Info: PDF/A mode OFF on input line 6106.
+LaTeX Info: Redefining \ref on input line 6146.
+LaTeX Info: Redefining \pageref on input line 6150.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-\Hy@abspage=\count316
-\c@Item=\count317
-\c@Hfootnote=\count318
+\Hy@abspage=\count302
+\c@Item=\count303
+\c@Hfootnote=\count304
 )
-Package hyperref Info: Driver (autodetected): hxetex.
- (hxetex.def
-File: hxetex.def 2022-02-21 v7.00n Hyperref driver for XeTeX
+Package hyperref Info: Driver (autodetected): hpdftex.
 
-(stringenc.sty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
-)
-)
-\pdfm@box=\box69
-\c@Hy@AnnotLevel=\count319
-\HyField@AnnotCount=\count320
-\Fld@listcount=\count321
-\c@bookmark@seq@number=\count322
- (rerunfilecheck.sty
-Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
- (atveryend-ltx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2021-06-07 v7.00m Hyperref driver for pdfTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
 Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
 kage
 with kernel methods
-) (uniquecounter.sty
+)
+\Fld@listcount=\count305
+\c@bookmark@seq@number=\count306
+
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
@@ -1123,10 +606,12 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip66
 )
-Requested font "[lmsans10-regular]:mapping=tex-text;" at 10.0pt
- -> lmsans10-regular
+LaTeX Font Info:    Trying to load font information for T1+cmss on input line 1
+22.
 
-(sample.aux)
+(/usr/share/texlive/texmf-dist/tex/latex/base/t1cmss.fd
+File: t1cmss.fd 2019/12/16 v2.5j Standard LaTeX font definitions
+) (./sample.aux)
 \openout1 = `sample.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 122.
@@ -1138,13 +623,6 @@ LaTeX Font Info:    ... okay on input line 122.
 LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 122.
 LaTeX Font Info:    ... okay on input line 122.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 122.
-LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
-22.
- (ts1cmr.fd
-File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
-)
-LaTeX Font Info:    ... okay on input line 122.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 122.
 LaTeX Font Info:    ... okay on input line 122.
 LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 122.
 LaTeX Font Info:    ... okay on input line 122.
@@ -1156,9 +634,9 @@ LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 122.
 LaTeX Font Info:    ... okay on input line 122.
 
 *geometry* driver: auto-detecting
-*geometry* detected driver: xetex
+*geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
-* driver: xetex
+* driver: pdftex
 * paper: a4paper
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
@@ -1189,142 +667,91 @@ LaTeX Font Info:    ... okay on input line 122.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-\c@mv@tabular=\count323
-\c@mv@boldtabular=\count324
+\c@mv@tabular=\count307
+\c@mv@boldtabular=\count308
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count309
+\scratchdimen=\dimen265
+\scratchbox=\box69
+\nofMPsegments=\count310
+\nofMParguments=\count311
+\everyMPshowfont=\toks36
+\MPscratchCnt=\count312
+\MPscratchDim=\dimen266
+\MPnumerator=\count313
+\makeMPintoPDFobject=\count314
+\everyMPtoPDFconversion=\toks37
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
 
-Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
-(fontspec)             this).
-
-\symlegacymaths=\mathgroup4
-LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 122.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 122.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 122.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 122.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 122.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 122.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 122.
-LaTeX Font Info:    Redeclaring math accent \check on input line 122.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 122.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 122.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \colon on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 122.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 122.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 122.
-LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 122.
-
-LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/Lato(0)/m/n on input line 122.
-LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 122.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/Lato(0)/m/n on input line 122.
-LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `tabular' on input line 122
-.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `tabular'
-(Font)                  OT1/cmr/m/n --> TU/Lato(0)/m/n on input line 122.
-LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `boldtabular' on input line
- 122.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `boldtabular
-'
-(Font)                  OT1/cmr/bx/n --> TU/Lato(0)/m/n on input line 122.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/Lato(0)/m/n --> TU/Lato(0)/m/n on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/Lato(0)/m/it on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/Lato(0)/b/n on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 122.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/Lato(0)/m/n --> TU/Lato(0)/b/n on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/Lato(0)/b/it on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 122.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 122.
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
 Package hyperref Info: Link coloring OFF on input line 122.
-(nameref.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
- (refcount.sty
+
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (gettitlestring.sty
+)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
-\c@section@level=\count325
+\c@section@level=\count315
 )
 LaTeX Info: Redefining \ref on input line 122.
 LaTeX Info: Redefining \pageref on input line 122.
 LaTeX Info: Redefining \nameref on input line 122.
- (sample.out) (sample.out)
+
+(./sample.out) (./sample.out)
 \@outlinefile=\write4
 \openout4 = `sample.out'.
 
-Requested font "[lmsans17-regular]:mapping=tex-text;" at 30.0pt
- -> lmsans17-regular
-Requested font "[lmsans10-bold]:mapping=tex-text;" at 30.0pt
- -> lmsans10-bold
-Requested font "[lmsans12-regular]:mapping=tex-text;" at 12.0pt
- -> lmsans12-regular
-Requested font "[lmsans10-bold]:mapping=tex-text;" at 12.0pt
- -> lmsans10-bold
-Requested font "[lmsans9-regular]:mapping=tex-text;" at 9.0pt
- -> lmsans9-regular
-Requested font "[FontAwesome5Free-Solid-900.otf]:script=latn;" at 9.0pt
- -> FontAwesome5Free-Solid-900.otf
-LaTeX Font Info:    Font shape `TU/Lato(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 134.
-Requested font "[Lato-Regular.ttf]/OT:script=latn;language=dflt;+liga;+tnum;+ln
-um;mapping=tex-text;" at 7.0pt
- -> Lato-Regular.ttf
-LaTeX Font Info:    Font shape `TU/Lato(0)/m/n' will be
-(Font)              scaled to size 5.0pt on input line 134.
-Requested font "[Lato-Regular.ttf]/OT:script=latn;language=dflt;+liga;+tnum;+ln
-um;mapping=tex-text;" at 5.0pt
- -> Lato-Regular.ttf
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree1 on i
+nput line 130.
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/ufontawesomefree1.fd)
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree2 on i
+nput line 132.
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/ufontawesomefree2.fd)
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <7> on input line 134.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <5> on input line 134.
-File: profile.jpeg Graphic file (type bmp)
-<profile.jpeg>
-Requested font "[lmsans12-regular]:mapping=tex-text;" at 14.4pt
- -> lmsans12-regular
-Requested font "[lmsans10-bold]:mapping=tex-text;" at 14.4pt
- -> lmsans10-bold
-Requested font "[lmsans10-bold]:mapping=tex-text;" at 10.0pt
- -> lmsans10-bold
+<profile.jpeg, id=9, 1084.05pt x 1100.11pt>
+File: profile.jpeg Graphic file (type jpg)
+<use profile.jpeg>
+Package pdftex.def Info: profile.jpeg  used on input line 137.
+(pdftex.def)             Requested size: 71.13188pt x 72.1811pt.
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree0 on i
+nput line 154.
 
-Overfull \hbox (6.09871pt too wide) in paragraph at lines 182--183
-[]\TU/lmss/m/n/10 Minimizing errors of vehicle dynamics using Koopman operation
-s on recorded 
+(/usr/share/texlive/texmf-dist/tex/latex/fontawesome5/ufontawesomefree0.fd)
+LaTeX Font Info:    Trying to load font information for TS1+cmss on input line 
+156.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmss.fd
+File: ts1cmss.fd 2019/12/16 v2.5j Standard LaTeX font definitions
+)
+Overfull \hbox (6.02394pt too wide) in paragraph at lines 182--183
+[]\T1/cmss/m/n/10 Minimizing er-rors of ve-hi-cle dy-nam-ics us-ing Koop-man op
+-er-a-tions on recorded 
  []
 
 
-Overfull \hbox (3.68605pt too wide) in paragraph at lines 277--281
-\TU/lmss/m/n/9 demic frameworks and real-world systems. I thrive
+Overfull \hbox (3.63634pt too wide) in paragraph at lines 277--281
+\T1/cmss/m/n/9 demic frame-works and real-world sys-tems. I thrive
  []
 
 
-Overfull \hbox (1.49808pt too wide) in paragraph at lines 277--281
-\TU/lmss/m/n/9 strained hardware and sharing knowledge through
+Overfull \hbox (1.4444pt too wide) in paragraph at lines 277--281
+\T1/cmss/m/n/9 strained hard-ware and shar-ing knowl-edge through
  []
 
 
@@ -1337,22 +764,51 @@ Overfull \hbox (0.4pt too wide) in paragraph at lines 290--290
 [][]  
  []
 
-Requested font "[lmsans10-bold]:mapping=tex-text;" at 9.0pt
- -> lmsans10-bold
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <9> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 308.
-Requested font "[lmsans9-oblique]:mapping=tex-text;" at 9.0pt
- -> lmsans9-oblique
 
-Overfull \hbox (6.268pt too wide) in paragraph at lines 306--308
-\TU/lmss/bx/n/9 Jose\TU/lmss/m/n/9 , Kavi Arya, “\TU/lmss/bx/n/9 P2Ag: Percepti
-on Pipeline 
+Overfull \hbox (0.60564pt too wide) in paragraph at lines 306--308
+\T1/cmss/bx/n/9 Jose\T1/cmss/m/n/9 , Kavi Arya, ``\T1/cmss/bx/n/9 P2Ag: Per-cep
+-tion Pipeline 
  []
 
 [1
 
-] [2] (sample.aux)
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./profile.jpeg>]
+Overfull \hbox (0.82361pt too wide) in paragraph at lines 355--355
+[]\T1/cmss/bx/n/9 Innovation Cal-lenge Re-gional Fi-nal-ists (eYIC 
+ []
+
+[2] (./sample.aux)
 Package rerunfilecheck Info: File `sample.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
- )
-Output written on sample.xdv (2 pages, 107212 bytes).
+ ) 
+Here is how much of TeX's memory you used:
+ 24149 strings out of 480247
+ 466295 string characters out of 5896151
+ 737865 words of memory out of 5000000
+ 41714 multiletter control sequences out of 15000+600000
+ 480439 words of font info for 46 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 100i,8n,104p,408b,907s stack positions out of 5000i,500n,10000p,200000b,80000s
+ </home/jsn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecsi0900.600pk
+> </home/jsn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecsx0900.600pk>
+ </home/jsn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/tcss0900.600pk> 
+</home/jsn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecss1000.600pk> <
+/home/jsn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/tcss1000.600pk>{/u
+sr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc} </home/j
+sn/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecsx1000.600pk> </home/js
+n/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecss1200.600pk> </home/jsn
+/.texlive2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecsx1440.600pk>{/usr/share/
+texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc} </home/jsn/.texli
+ve2021/texmf-var/fonts/pk/ljfour/jknappen/ec/ecss0900.600pk>{/usr/share/texlive
+/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc} </home/jsn/.texlive2021/
+texmf-var/fonts/pk/ljfour/jknappen/ec/ecsx1200.600pk> </home/jsn/.texlive2021/t
+exmf-var/fonts/pk/ljfour/jknappen/ec/ecsx2986.600pk></usr/share/texlive/texmf-d
+ist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on sample.pdf (2 pages, 279538 bytes).
+PDF statistics:
+ 468 PDF objects out of 1000 (max. 8388607)
+ 79 compressed objects within 1 object stream
+ 3 named destinations out of 1000 (max. 500000)
+ 18 words of extra memory for PDF output out of 10000 (max. 10000000)
+
